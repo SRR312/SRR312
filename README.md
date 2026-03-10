@@ -1,16 +1,21 @@
-## Hi there 👋
+# Sally Ryan
 
-<!--
-**SRR312/SRR312** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Communications leader exploring AI, open models, and how we explain emerging technology.
 
-Here are some ideas to get you started:
+## Interests
+AI communication
+Open source ecosystems
+Narrative strategy for technical innovation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Experiments
+AI explainers
+Prompt engineering
+LLM storytelling frameworks
+
+## Projects
+AI Communications Playbook
+AI Explainer Threads
+Complex topics
+
+## Contact
+LinkedIn
